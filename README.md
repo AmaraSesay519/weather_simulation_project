@@ -2,7 +2,7 @@
 
 A small real-time weather simulation built with Pygame and procedural graphics. It demonstrates rain and snow particle systems, storm lightning, adjustable wind, wet ground and puddles, snow accumulation, and live performance counters.
 
-**Git repository:** https://github.com/AmaraSesay519/weather_simulation_project.git
+**Git repository:** https://github.com/AmaraSesay519/weather_simulation_project.git 
 
 ## Table of Contents
 - [Requirements](#requirements)
