@@ -53,8 +53,16 @@ No external assets or API keys are required. Particle positions and lightning ti
 ## Attribution and licences
 The project source is original and uses Pygame. Pygame is distributed under the GNU LGPL; see https://www.pygame.org/docs/ and https://www.pygame.org/wiki/about for details. No third-party images, sounds, or other assets are included.
 
-## Submission details to complete
-- Student/group member names and IDs: [ADD DETAILS]
-- Individual contributions: [ADD DETAILS]
-- Git repository URL: [ADD AFTER PUSHING]
-- Final tag or commit: [ADD AFTER COMMITTING]
+## Group Members and Individual Contributions
+
+| No. | Name | ID | Contribution |
+|---:|---|---:|---|
+| 1 | Mustapha Sankoh | 10520 | Project coordination |
+| 2 | Theresa W. B. Mansaray | 10730 | Environment setup and configuration |
+| 3 | Hawa Koroma | 10734 | Internet provision |
+| 4 | Amara Sesay | 10519 | Project building and testing |
+| 5 | Abu Bakarr Kargbo | 11768 | Screenshots of the three weather results |
+| 6 | Saillieu Turay | 10963 | Report writing |
+
+- Git repository URL: https://github.com/AmaraSesay519/weather_simulation_project.git
+
