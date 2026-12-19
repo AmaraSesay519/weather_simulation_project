@@ -88,4 +88,4 @@ The project source is original and uses Pygame. Pygame is distributed under the 
 | 3 | Hawa Koroma | 10734 | Internet provision |
 | 4 | Amara Sesay | 10519 | Project building and testing |
 | 5 | Abu Bakarr Kargbo | 11768 | Screenshots of the three weather results |
-| 6 | Saillieu Turay | 10963 | Report writing |
+| 6 | Saillieu Turay | 10963 | Report writing | 
